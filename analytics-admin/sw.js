@@ -1,0 +1,2 @@
+self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim())); // Network only: no private data or login responses cached.
+self.addEventListener('fetch',e=>{if(e.request.mode==='navigate')e.respondWith(fetch(e.request).catch(()=>new Response('Barnhart Command Center requires an internet connection.',{status:503,headers:{'Content-Type':'text/plain','Cache-Control':'no-store'}})))});

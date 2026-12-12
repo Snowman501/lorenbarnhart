@@ -1,0 +1,18 @@
+{
+  "id": "/analytics-admin/",
+  "name": "Barnhart Command Center",
+  "short_name": "Barnhart",
+  "start_url": "/analytics-admin/",
+  "scope": "/analytics-admin/",
+  "display": "standalone",
+  "background_color": "#151d2b",
+  "theme_color": "#151d2b",
+  "icons": [
+    {
+      "src": "/analytics-admin/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
