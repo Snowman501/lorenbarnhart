@@ -41,6 +41,19 @@
           "value": "no-store"
         }
       ]
+    },
+    {
+      "source": "/analytics-admin/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
     }
   ]
 }
