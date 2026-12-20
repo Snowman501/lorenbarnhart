@@ -39,3 +39,15 @@
 .scene-links a{color:var(--scene-accent);text-underline-offset:3px}
 @media(max-width:720px){.living-stage{min-height:480px;padding:.65rem;align-items:flex-end}.scene-glass{margin-top:4.5rem;padding:1.15rem}.scene-art{background-position:center 47%}.scene-copy{min-height:5rem}.scene-controls{gap:.4rem}.story-preview{padding:1rem}}
 @media(prefers-reduced-motion:reduce){.scene-fog,.scene-glow{animation:none!important}.scene-art{transition:none}.living-stage .scene-art{transform:none}}
+
+/* Keep the environmental art visible alongside the reading glass on desktop. */
+.story-preview .scene-copy{color:#f4efe6}
+@media(min-width:850px){
+ .living-stage{min-height:570px;justify-content:flex-end;align-items:center;background:#101418}
+ .scene-glass{width:min(56%,600px);margin:0}
+ .story-preview[data-story=solon] .scene-art{background-image:linear-gradient(90deg,transparent 25%,#10141824 43%,#101418da 65%,#101418 100%),var(--scene-image);background-size:100% 100%,60% auto;background-position:center,left 54%;background-repeat:no-repeat}
+ .story-preview[data-story=sanpedro] .scene-art{background-image:linear-gradient(90deg,transparent 20%,#10141818 43%,#101418bb 68%,#101418 100%),var(--scene-image);background-size:100% 100%,60% auto;background-position:center,left 50%;background-repeat:no-repeat}
+ .story-preview[data-story=memoir] .scene-art{background-position:center;background-size:cover}
+ .scene-fog{opacity:.6}
+}
+@media(max-width:849px){.scene-glass{margin-top:10rem;background:rgba(16,20,24,.85)}.living-stage{align-items:flex-end}.story-preview[data-story=solon] .scene-art{background-position:center,center 49%}}
