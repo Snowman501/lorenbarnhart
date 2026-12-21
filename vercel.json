@@ -42,5 +42,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/books/the-house-that-asked-our-names/:path*",
+      "destination": "/books/where-they-still-whisper/",
+      "permanent": true
+    },
+    {
+      "source": "/books/heart-of-the-possessed/:path*",
+      "destination": "/books/",
+      "permanent": false
+    }
   ]
 }
