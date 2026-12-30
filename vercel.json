@@ -53,6 +53,11 @@
       "source": "/books/heart-of-the-possessed/:path*",
       "destination": "/books/",
       "permanent": false
+    },
+    {
+      "source": "/books/san-pedro-protocol/:path*",
+      "destination": "/books/",
+      "permanent": false
     }
   ]
 }
